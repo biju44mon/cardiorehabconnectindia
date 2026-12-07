@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CardioRehab Connect India</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #edf3f8;
+  margin: 0;
+  padding: 25px;
+  color: #17324d;
+}
+.container {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #0001;
+}
+h1 { color: #174c75; }
+.patient {
+  background: #e8f2ff;
+  padding: 25px;
+  border-radius: 12px;
+}
+.heart {
+  font-size: 55px;
+  color: #16834a;
+  font-weight: bold;
+}
+.status {
+  background: #fff0c2;
+  padding: 10px;
+  border-radius: 8px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>CardioRehab Connect India</h1>
+<p>Cardiac Rehabilitation Monitoring</p>
+<hr>
+<div class="patient">
+<h2>Patient P-001</h2>
+<div class="heart">-- BPM</div>
+<p class="status">Awaiting Polar H10 connection</p>
+<p>Exercise session: Not started</p>
+<p>Blood pressure: Not recorded</p>
+</div>
+<p>Trial dashboard - Visual prototype only</p>
+</div>
+</body>
+</html>
